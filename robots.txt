@@ -1,0 +1,30 @@
+# Search engines and AI search: allowed (no rule means allowed)
+User-agent: *
+Allow: /
+
+# AI model training: not allowed
+# OpenAI training (OAI-SearchBot for ChatGPT search stays allowed)
+User-agent: GPTBot
+Disallow: /
+
+# Google Gemini training (Googlebot and Google Search stay allowed)
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic training (Claude-SearchBot and Claude-User stay allowed)
+User-agent: ClaudeBot
+Disallow: /
+
+# Apple foundation model training (Applebot and Apple search stay allowed)
+User-agent: Applebot-Extended
+Disallow: /
+
+# Common Crawl, a public dataset widely used for AI training
+User-agent: CCBot
+Disallow: /
+
+# Meta AI training
+User-agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://ryanbuckner.github.io/forbidden-forest/sitemap.xml
