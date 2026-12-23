@@ -28,3 +28,4 @@ User-agent: meta-externalagent
 Disallow: /
 
 Sitemap: https://ryanbuckner.github.io/forbidden-forest/sitemap.xml
+Sitemap: https://ryanbuckner.github.io/suntide-listings-by-owner/sitemap.xml
